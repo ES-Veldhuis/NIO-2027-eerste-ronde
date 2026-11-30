@@ -1,0 +1,1 @@
+(lambda n:print("ABCDEFGHIJKLMNOPQRSTUVWXYZ"[(10*(sum(map(int,n[::2])))+sum(map(int,n[1::2])))%26]))(input())
